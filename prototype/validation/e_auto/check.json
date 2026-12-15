@@ -1,0 +1,194 @@
+{
+  "count": 2144,
+  "seconds": 71.46666666666667,
+  "audio": [
+    {
+      "db": -22.08,
+      "asr": "先看一遍球是怎么到出手人手里的"
+    },
+    {
+      "db": -21.74,
+      "asr": "到回片头注意持球人身边还有远端的队友"
+    },
+    {
+      "db": -17.43,
+      "asr": "先看十一号和三十二号靠近的这一刻看防守的五号接下来是怎么走的"
+    },
+    {
+      "db": -17.41,
+      "asr": "注意三十号和球的距离两个人都在附近能不能算包价还得看他们接下来跟谁"
+    },
+    {
+      "db": -17.8,
+      "asr": "这里求权可能从十一号转到了三十二号"
+    },
+    {
+      "db": -17.85,
+      "asr": "这里求权可能从三十二号转到了三号"
+    },
+    {
+      "db": -20.09,
+      "asr": "在看无球的二十五号他从一侧移动到另一侧附近的防守人有没有被带走"
+    },
+    {
+      "db": -17.39,
+      "asr": "从接球道出手最近防守人约十二点二变到十点四英尺出手有空间手部干扰位置"
+    },
+    {
+      "db": -17.68,
+      "asr": "最后看看出手时的干扰再看球的结果"
+    }
+  ],
+  "checked": [
+    {
+      "frame": 0,
+      "source": 150,
+      "mae": 2.888,
+      "owner": "T5",
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 286,
+      "source": 4,
+      "mae": 3.115,
+      "owner": "T5",
+      "on_court": 10,
+      "est": [
+        "T10"
+      ]
+    },
+    {
+      "frame": 328,
+      "source": 88,
+      "mae": 3.23,
+      "owner": "T5",
+      "on_court": 10,
+      "est": [
+        "T5"
+      ]
+    },
+    {
+      "frame": 389,
+      "source": 210,
+      "mae": 3.64,
+      "owner": "T5",
+      "on_court": 10,
+      "est": [
+        "T3",
+        "T5"
+      ]
+    },
+    {
+      "frame": 425,
+      "source": 282,
+      "mae": 3.236,
+      "owner": "T4",
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 474,
+      "source": 380,
+      "mae": 3.128,
+      "owner": "T4",
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 533,
+      "source": 498,
+      "mae": 3.275,
+      "owner": "T3",
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 551,
+      "source": 534,
+      "mae": 3.098,
+      "owner": null,
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 593,
+      "source": 618,
+      "mae": 3.149,
+      "owner": null,
+      "on_court": 11,
+      "est": []
+    },
+    {
+      "frame": 611,
+      "source": 654,
+      "mae": 3.44,
+      "owner": null,
+      "on_court": 10,
+      "est": [
+        "T12"
+      ]
+    },
+    {
+      "frame": 748,
+      "source": 102,
+      "mae": 3.474,
+      "owner": "T5",
+      "on_court": 10,
+      "est": [
+        "T5",
+        "T6"
+      ]
+    },
+    {
+      "frame": 978,
+      "source": 220,
+      "mae": 3.033,
+      "owner": "T5",
+      "on_court": 10,
+      "est": [
+        "T6"
+      ]
+    },
+    {
+      "frame": 1164,
+      "source": 263,
+      "mae": 3.35,
+      "owner": null,
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 1284,
+      "source": 480,
+      "mae": 3.597,
+      "owner": null,
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 1548,
+      "source": 295,
+      "mae": 3.65,
+      "owner": "T4",
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 1881,
+      "source": 520,
+      "mae": 3.2,
+      "owner": "T3",
+      "on_court": 10,
+      "est": []
+    },
+    {
+      "frame": 2076,
+      "source": 608,
+      "mae": 2.937,
+      "owner": null,
+      "on_court": 11,
+      "est": []
+    }
+  ]
+}

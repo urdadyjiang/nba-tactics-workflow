@@ -1,0 +1,554 @@
+﻿片段,源帧,秒,相机,有坐标,补点,姓名数,球x,球y,状态,轨迹,姓名,依据
+a,0,0.0,fit,9,0,9,723.8,238.1,control,T3,Jalen Brunson,ball+box
+a,6,0.1,flow,9,0,9,750.0,223.8,control,T3,Jalen Brunson,ball+box
+a,12,0.2,fit,9,0,9,757.6,221.5,control,T3,Jalen Brunson,ball+box
+a,18,0.3,flow,9,0,9,754.8,219.2,control,T3,Jalen Brunson,ball+box
+a,24,0.4,fit,9,0,9,745.6,224.8,control,T3,Jalen Brunson,ball+box
+a,30,0.5,flow,10,0,9,737.4,246.5,control,T3,Jalen Brunson,ball+box
+a,36,0.6,fit,10,0,9,735.8,269.6,control,T3,Jalen Brunson,same_owner_gap
+a,42,0.7,flow,10,0,9,746.9,251.6,control,T3,Jalen Brunson,ball+box
+a,48,0.8,fit,9,0,9,,,control,T3,Jalen Brunson,same_owner_gap
+a,54,0.9,flow,9,0,9,771.6,230.8,control,T3,Jalen Brunson,ball+box
+a,60,1.0,fit,9,0,9,778.9,227.1,control,T3,Jalen Brunson,ball+box
+a,66,1.1,flow,9,1,9,781.0,227.1,control,T3,Jalen Brunson,ball+box
+a,72,1.2,fit,9,1,9,775.1,235.5,control,T3,Jalen Brunson,ball+box
+a,78,1.3,flow,9,0,9,772.3,258.8,control,T3,Jalen Brunson,ball+box
+a,84,1.4,fit,9,0,9,,,control,T3,Jalen Brunson,same_owner_gap
+a,90,1.5,flow,9,0,9,768.7,251.4,control,T3,Jalen Brunson,ball+box
+a,96,1.6,fit,9,0,9,765.3,242.4,control,T3,Jalen Brunson,ball+box
+a,102,1.7,flow,9,0,9,760.0,239.7,control,T3,Jalen Brunson,ball+box
+a,108,1.8,fit,9,0,9,756.6,239.7,control,T3,Jalen Brunson,ball+box
+a,114,1.9,flow,9,0,9,754.4,244.1,control,T3,Jalen Brunson,ball+box
+a,120,2.0,fit,9,0,9,753.9,256.7,control,T3,Jalen Brunson,ball+box
+a,126,2.1,flow,10,0,10,754.5,280.7,control,T3,Jalen Brunson,ball+box
+a,132,2.2,fit,10,0,10,756.4,259.9,control,T3,Jalen Brunson,ball+box
+a,138,2.3,flow,10,0,10,755.2,243.3,control,T3,Jalen Brunson,ball+box
+a,144,2.4,fit,10,0,10,751.7,233.7,control,T3,Jalen Brunson,ball+box
+a,150,2.5,flow,10,0,10,,,unknown,,,unknown
+a,156,2.6,fit,10,0,10,,,unknown,,,unknown
+a,162,2.7,flow,10,0,10,,,unknown,,,unknown
+a,168,2.8,fit,10,0,10,,,unknown,,,unknown
+a,174,2.9,flow,10,0,10,,,unknown,,,unknown
+a,180,3.0,fit,10,0,10,,,unknown,,,unknown
+a,186,3.1,flow,10,0,10,,,unknown,,,unknown
+a,192,3.2,fit,10,0,10,,,unknown,,,unknown
+a,198,3.3,flow,10,0,10,,,unknown,,,unknown
+a,204,3.4,fit,10,0,10,,,unknown,,,unknown
+a,210,3.5,flow,10,0,10,,,unknown,,,unknown
+a,216,3.6,fit,10,0,10,,,unknown,,,unknown
+a,222,3.7,flow,10,0,10,,,unknown,,,unknown
+a,228,3.8,fit,10,0,10,,,unknown,,,unknown
+a,234,3.9,flow,10,0,10,,,unknown,,,unknown
+a,240,4.0,fit,10,0,10,,,unknown,,,unknown
+a,246,4.1,flow,10,1,10,,,unknown,,,unknown
+a,252,4.2,fit,9,0,9,745.0,215.0,control,T11,Karl-Anthony Towns,ball+box
+a,258,4.3,flow,9,0,9,750.1,227.2,control,T11,Karl-Anthony Towns,ball+box
+a,264,4.4,fit,9,0,9,750.9,214.7,control,T11,Karl-Anthony Towns,ball+box
+a,270,4.5,flow,9,0,9,753.0,212.9,control,T11,Karl-Anthony Towns,ball+box
+a,276,4.6,fit,9,1,9,760.5,210.6,control,T11,Karl-Anthony Towns,ball+box
+a,282,4.7,flow,9,0,9,771.4,209.9,control,T11,Karl-Anthony Towns,ball+box
+a,288,4.8,fit,9,0,9,784.7,209.7,control,T11,Karl-Anthony Towns,ball+box
+a,294,4.9,flow,9,0,9,793.8,215.9,control,T11,Karl-Anthony Towns,ball+box
+a,300,5.0,fit,10,0,10,797.7,220.8,control,T11,Karl-Anthony Towns,ball+box
+a,306,5.1,flow,10,0,10,797.3,221.9,control,T11,Karl-Anthony Towns,ball+box
+a,312,5.2,fit,10,0,10,794.3,221.8,control,T11,Karl-Anthony Towns,ball+box
+a,318,5.3,flow,10,0,10,791.4,221.0,control,T11,Karl-Anthony Towns,ball+box
+a,324,5.4,fit,10,1,10,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,330,5.5,flow,10,0,10,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,336,5.6,fit,10,0,10,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,342,5.7,flow,10,0,10,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,348,5.8,fit,10,0,10,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,354,5.9,flow,10,0,10,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,360,6.0,fit,9,0,9,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,366,6.1,flow,9,0,9,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,372,6.2,fit,9,0,9,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,378,6.3,flow,9,0,9,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,384,6.4,fit,9,0,9,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,390,6.5,flow,9,0,9,798.9,198.1,control,T11,Karl-Anthony Towns,ball+box
+a,396,6.6,fit,9,0,9,800.2,197.5,control,T11,Karl-Anthony Towns,ball+box
+a,402,6.7,flow,9,0,9,,,control,T11,Karl-Anthony Towns,same_owner_gap
+a,408,6.8,fit,10,1,10,804.5,190.6,control,T11,Karl-Anthony Towns,ball+box
+a,414,6.9,flow,10,1,10,784.9,167.3,control,T11,Karl-Anthony Towns,ball+box
+a,420,7.0,fit,10,1,10,746.2,150.0,pass_candidate,,,unknown
+a,426,7.1,flow,10,1,10,,,pass_candidate,,,unknown
+a,432,7.2,fit,10,1,10,,,pass_candidate,,,unknown
+a,438,7.3,flow,10,1,10,,,pass_candidate,,,unknown
+a,444,7.4,fit,10,1,10,616.2,150.0,control,T3,Jalen Brunson,ball+box
+a,450,7.5,flow,10,0,10,637.4,151.3,control,T3,Jalen Brunson,ball+box
+a,456,7.6,fit,10,0,10,632.2,164.2,control,T3,Jalen Brunson,ball+box
+a,462,7.7,flow,10,0,10,622.1,168.8,control,T3,Jalen Brunson,ball+box
+a,468,7.8,fit,10,0,10,,,control,T3,Jalen Brunson,same_owner_gap
+a,474,7.9,flow,10,0,10,,,control,T3,Jalen Brunson,same_owner_gap
+a,480,8.0,fit,10,0,10,,,control,T3,Jalen Brunson,same_owner_gap
+a,486,8.1,flow,10,0,10,,,control,T3,Jalen Brunson,same_owner_gap
+a,492,8.2,fit,10,0,10,617.6,101.1,control,T3,Jalen Brunson,ball+box
+a,498,8.3,flow,10,0,10,619.2,84.3,shot,,,shot_path
+a,504,8.4,fit,10,0,10,612.2,62.0,shot,,,shot_path
+a,510,8.5,flow,10,0,10,587.5,30.7,shot,,,shot_path
+a,516,8.6,fit,10,0,10,565.1,12.5,shot,,,shot_path
+a,522,8.7,flow,10,1,10,544.0,6.7,shot,,,shot_path
+a,528,8.8,fit,10,1,10,524.8,7.8,shot,,,shot_path
+a,534,8.9,flow,10,1,10,505.9,6.8,shot,,,shot_path
+a,540,9.0,fit,10,1,10,487.8,6.6,shot,,,shot_path
+a,546,9.1,flow,10,1,10,473.2,9.7,shot,,,shot_path
+a,552,9.2,fit,10,0,10,457.2,21.7,shot,,,shot_path
+a,558,9.3,flow,10,0,10,441.3,37.8,shot,,,shot_path
+a,564,9.4,fit,10,0,10,422.5,60.4,shot,,,shot_path
+a,570,9.5,flow,10,0,10,400.5,88.8,shot,,,shot_path
+a,576,9.6,fit,10,1,10,377.7,120.1,shot,,,shot_path
+a,582,9.7,flow,10,1,10,352.0,161.4,shot,,,shot_path
+a,588,9.8,fit,10,1,10,348.3,171.2,unknown,,,unknown
+a,594,9.9,flow,10,1,10,342.2,186.2,unknown,,,unknown
+a,600,10.0,fit,10,0,10,336.4,206.9,unknown,,,unknown
+a,606,10.1,flow,10,0,10,350.5,158.3,unknown,,,unknown
+a,612,10.2,fit,9,0,9,,,unknown,,,unknown
+a,618,10.3,flow,9,0,9,,,unknown,,,unknown
+a,624,10.4,fit,9,0,9,308.3,327.4,control,T7,OG Anunoby,ball+box
+a,630,10.5,flow,9,0,9,299.4,316.0,control,T7,OG Anunoby,ball+box
+a,636,10.6,fit,9,1,9,292.4,297.1,unknown,,,unknown
+a,642,10.7,flow,9,0,9,285.8,281.3,unknown,,,unknown
+a,648,10.8,fit,9,1,9,280.6,271.2,unknown,,,unknown
+a,654,10.9,flow,10,0,9,275.1,267.0,unknown,,,unknown
+a,660,11.0,fit,9,0,8,265.0,268.1,unknown,,,unknown
+a,666,11.1,flow,10,1,8,249.9,273.8,unknown,,,unknown
+a,672,11.2,fit,10,1,8,231.3,285.9,unknown,,,unknown
+a,678,11.3,flow,10,1,8,212.3,273.8,unknown,,,unknown
+a,684,11.4,fit,10,0,8,196.4,273.1,control,T2,Nickeil Alexander-Walker,ball+box
+a,690,11.5,flow,10,0,8,,,control,T2,Nickeil Alexander-Walker,same_owner_gap
+a,696,11.6,fit,10,0,8,,,control,T2,Nickeil Alexander-Walker,same_owner_gap
+a,702,11.7,flow,10,0,8,182.3,260.6,control,T2,Nickeil Alexander-Walker,ball+box
+a,708,11.8,fit,10,0,8,190.7,240.7,control,T2,Nickeil Alexander-Walker,ball+box
+a,714,11.9,flow,10,0,8,201.2,232.7,control,T2,Nickeil Alexander-Walker,ball+box
+a,720,12.0,fit,10,0,8,217.0,233.4,control,T2,Nickeil Alexander-Walker,ball+box
+a,726,12.1,flow,8,0,6,,,pass_candidate,,,unknown
+a,732,12.2,fit,8,0,6,245.4,251.2,pass_candidate,,,unknown
+a,738,12.3,flow,8,0,6,262.5,271.0,pass_candidate,,,unknown
+a,744,12.4,fit,10,0,6,,,pass_candidate,,,static
+a,750,12.5,flow,9,0,5,,,pass_candidate,,,static
+a,756,12.6,fit,9,0,5,,,pass_candidate,,,static
+a,762,12.7,flow,10,0,5,,,pass_candidate,,,static
+a,768,12.8,fit,10,0,4,381.9,336.6,control,T5,Dyson Daniels,ball+box
+a,774,12.9,flow,9,1,4,413.9,358.7,control,T5,Dyson Daniels,ball+box
+a,780,13.0,fit,9,2,4,443.6,396.8,control,T5,Dyson Daniels,same_owner_gap
+a,786,13.1,flow,7,1,3,460.8,372.3,control,T5,Dyson Daniels,same_owner_gap
+a,792,13.2,fit,7,0,3,475.6,354.7,control,T5,Dyson Daniels,ball+box
+a,798,13.3,flow,7,0,3,490.7,345.8,control,T5,Dyson Daniels,ball+box
+a,804,13.4,fit,6,1,3,510.3,340.2,control,T5,Dyson Daniels,ball+box
+a,810,13.5,flow,6,1,3,530.5,339.1,control,T5,Dyson Daniels,ball+box
+a,816,13.6,fit,6,0,3,553.9,342.5,control,T5,Dyson Daniels,ball+box
+b,0,0.0,flow,8,0,8,225.2,319.3,control,T5,Jalen Brunson,ball+box
+b,6,0.1,flow,8,0,8,229.1,306.9,control,T5,Jalen Brunson,ball+box
+b,12,0.2,fit,9,0,9,253.5,303.4,pass_candidate,,,unknown
+b,18,0.3,flow,10,0,10,290.0,305.5,pass_candidate,,,unknown
+b,24,0.4,fit,10,0,10,320.8,310.8,pass_candidate,,,unknown
+b,30,0.5,flow,10,0,10,353.2,320.5,control,T2,Josh Hart,ball+box
+b,36,0.6,fit,10,0,10,386.8,333.9,control,T2,Josh Hart,ball+box
+b,42,0.7,flow,10,0,10,,,control,T2,Josh Hart,same_owner_gap
+b,48,0.8,fit,10,0,10,,,control,T2,Josh Hart,same_owner_gap
+b,54,0.9,flow,10,0,10,451.0,378.2,control,T2,Josh Hart,ball+box
+b,60,1.0,fit,10,0,10,,,control,T2,Josh Hart,same_owner_gap
+b,66,1.1,flow,10,1,10,464.9,374.6,control,T2,Josh Hart,ball+box
+b,72,1.2,fit,10,0,10,468.8,339.8,control,T2,Josh Hart,ball+box
+b,78,1.3,flow,10,0,10,,,control,T2,Josh Hart,same_owner_gap
+b,84,1.4,fit,10,0,10,486.1,364.7,control,T2,Josh Hart,ball+box
+b,90,1.5,flow,10,0,10,,,control,T2,Josh Hart,same_owner_gap
+b,96,1.6,fit,10,0,10,924.8,130.1,control,T2,Josh Hart,same_owner_gap
+b,102,1.7,flow,10,0,10,903.0,130.3,control,T2,Josh Hart,same_owner_gap
+b,108,1.8,fit,10,0,10,883.2,132.3,control,T2,Josh Hart,same_owner_gap
+b,114,1.9,flow,10,0,10,804.3,172.0,control,T2,Josh Hart,same_owner_gap
+b,120,2.0,fit,10,1,10,552.6,312.5,control,T2,Josh Hart,ball+box
+b,126,2.1,flow,10,0,10,580.2,335.9,control,T2,Josh Hart,ball+box
+b,132,2.2,fit,10,0,10,594.3,325.1,control,T2,Josh Hart,ball+box
+b,138,2.3,flow,10,0,10,605.4,299.0,control,T2,Josh Hart,ball+box
+b,144,2.4,fit,10,0,10,,,unknown,,,static
+b,150,2.5,flow,10,0,10,819.3,133.4,unknown,,,unknown
+b,156,2.6,fit,10,0,10,,,unknown,,,static
+b,162,2.7,flow,10,0,10,,,unknown,,,static
+b,168,2.8,fit,11,0,10,,,unknown,,,static
+b,174,2.9,flow,11,0,10,,,unknown,,,static
+b,180,3.0,fit,11,1,10,,,unknown,,,unknown
+b,186,3.1,flow,11,1,10,,,unknown,,,static
+b,192,3.2,fit,11,0,10,441.5,127.8,unknown,,,unknown
+b,198,3.3,flow,10,0,10,,,unknown,,,static
+b,204,3.4,fit,10,0,10,433.2,125.6,unknown,,,unknown
+b,210,3.5,flow,10,0,10,,,unknown,,,static
+b,216,3.6,fit,10,1,10,,,unknown,,,static
+b,222,3.7,flow,10,1,10,,,unknown,,,static
+b,228,3.8,fit,10,1,10,,,unknown,,,static
+b,234,3.9,flow,10,1,10,,,unknown,,,static
+b,240,4.0,fit,10,0,10,,,unknown,,,unknown
+b,246,4.1,flow,10,1,10,502.1,195.3,unknown,,,unknown
+b,252,4.2,fit,10,1,10,443.5,200.3,unknown,,,unknown
+b,258,4.3,flow,10,1,10,126.4,118.0,unknown,,,unknown
+b,264,4.4,fit,10,1,10,125.6,118.8,unknown,,,unknown
+b,270,4.5,flow,10,0,10,256.0,238.8,unknown,,,unknown
+b,276,4.6,fit,10,1,10,222.8,250.3,control,T1,Karl-Anthony Towns,ball+box
+b,282,4.7,flow,10,1,10,217.0,257.9,control,T1,Karl-Anthony Towns,ball+box
+b,288,4.8,fit,10,0,10,219.9,256.6,control,T1,Karl-Anthony Towns,ball+box
+b,294,4.9,flow,10,0,10,224.9,235.3,control,T1,Karl-Anthony Towns,ball+box
+b,300,5.0,fit,10,0,10,213.8,218.6,control,T1,Karl-Anthony Towns,ball+box
+b,306,5.1,flow,10,0,10,211.1,206.6,control,T1,Karl-Anthony Towns,ball+box
+b,312,5.2,fit,10,0,10,222.8,182.0,shot,,,shot_path
+b,318,5.3,flow,10,0,10,254.7,146.4,shot,,,shot_path
+b,324,5.4,fit,10,0,10,410.3,124.0,shot,,,shot_path
+b,330,5.5,flow,10,0,10,322.2,90.1,shot,,,shot_path
+b,336,5.6,fit,10,1,10,356.3,70.1,shot,,,shot_path
+b,342,5.7,flow,10,1,10,389.3,53.9,shot,,,shot_path
+b,348,5.8,fit,10,1,10,424.2,43.5,shot,,,shot_path
+b,354,5.9,flow,10,0,10,456.5,38.7,shot,,,shot_path
+b,360,6.0,fit,10,0,10,489.3,38.8,shot,,,shot_path
+b,366,6.1,flow,10,0,10,521.2,44.4,shot,,,shot_path
+b,372,6.2,fit,9,0,9,554.4,55.4,shot,,,shot_path
+b,378,6.3,flow,9,0,9,586.2,73.7,shot,,,shot_path
+b,384,6.4,fit,9,0,9,618.4,96.4,shot,,,shot_path
+b,390,6.5,flow,9,0,9,649.3,123.3,shot,,,shot_path
+b,396,6.6,fit,9,0,9,675.1,149.0,shot,,,shot_path
+b,402,6.7,flow,9,0,9,680.2,134.5,unknown,,,unknown
+b,408,6.8,fit,9,0,9,686.8,125.2,unknown,,,unknown
+b,414,6.9,flow,9,0,9,690.6,121.9,unknown,,,unknown
+b,420,7.0,fit,9,0,9,696.3,123.2,unknown,,,unknown
+b,426,7.1,flow,9,0,9,701.2,129.2,unknown,,,unknown
+b,432,7.2,fit,9,0,9,708.0,143.3,unknown,,,unknown
+b,438,7.3,flow,9,2,9,,,unknown,,,unknown
+b,444,7.4,fit,8,1,8,721.6,185.1,unknown,,,unknown
+b,450,7.5,flow,8,0,8,728.7,213.7,unknown,,,unknown
+b,456,7.6,fit,8,1,8,736.6,247.1,unknown,,,unknown
+b,462,7.7,flow,9,0,8,742.5,287.0,unknown,,,unknown
+b,468,7.8,fit,8,0,8,749.9,329.9,unknown,,,unknown
+b,474,7.9,flow,8,0,8,760.3,327.4,unknown,,,unknown
+b,480,8.0,fit,8,2,8,769.7,302.1,unknown,,,unknown
+b,486,8.1,flow,8,1,8,779.0,281.2,unknown,,,unknown
+b,492,8.2,fit,8,1,8,786.5,264.2,unknown,,,unknown
+b,498,8.3,flow,9,0,8,794.1,254.3,unknown,,,unknown
+b,504,8.4,fit,9,1,8,,,unknown,,,unknown
+b,510,8.5,flow,9,0,8,809.5,250.3,unknown,,,unknown
+b,516,8.6,fit,8,0,7,816.0,256.9,unknown,,,unknown
+b,522,8.7,flow,8,0,7,831.4,269.3,rebound_candidate,T12,Julian Champagnie,ball+box
+b,528,8.8,fit,8,0,7,845.8,290.2,control,T12,Julian Champagnie,ball+box
+b,534,8.9,flow,8,0,7,852.1,313.7,control,T12,Julian Champagnie,ball+box
+b,540,9.0,fit,8,0,7,847.4,333.1,control,T12,Julian Champagnie,ball+box
+b,546,9.1,flow,7,1,6,,,control,T12,Julian Champagnie,same_owner_gap
+b,552,9.2,fit,7,0,6,849.7,352.7,control,T12,Julian Champagnie,ball+box
+b,558,9.3,flow,7,1,6,844.0,349.7,control,T12,Julian Champagnie,ball+box
+b,564,9.4,fit,7,3,6,825.9,330.4,control,T12,Julian Champagnie,ball+box
+b,570,9.5,flow,7,3,6,790.6,302.3,pass_candidate,,,unknown
+b,576,9.6,fit,7,0,6,752.9,280.4,pass_candidate,,,unknown
+b,582,9.7,flow,7,1,6,721.4,265.5,pass_candidate,,,unknown
+b,588,9.8,fit,8,1,6,693.5,255.9,pass_candidate,,,unknown
+b,594,9.9,flow,8,0,6,669.3,249.8,pass_candidate,,,unknown
+b,600,10.0,fit,8,0,6,648.0,250.9,control,T9,Devin Vassell,ball+box
+b,606,10.1,flow,8,0,6,634.1,255.8,control,T9,Devin Vassell,ball+box
+b,612,10.2,fit,8,0,6,639.7,266.5,control,T9,Devin Vassell,ball+box
+b,618,10.3,flow,8,0,6,642.3,270.5,control,T9,Devin Vassell,ball+box
+b,624,10.4,fit,8,0,6,639.1,263.8,control,T9,Devin Vassell,ball+box
+b,630,10.5,flow,8,0,6,636.8,260.8,control,T9,Devin Vassell,ball+box
+b,636,10.6,fit,8,0,6,635.5,271.8,control,T9,Devin Vassell,ball+box
+b,642,10.7,flow,8,0,6,640.7,298.1,control,T9,Devin Vassell,same_owner_gap
+b,648,10.8,fit,8,0,6,646.0,322.7,unknown,,,contested
+b,654,10.9,flow,8,0,6,663.7,303.3,control,T9,Devin Vassell,same_owner_gap
+b,660,11.0,fit,10,0,6,681.3,288.0,control,T9,Devin Vassell,ball+box
+b,666,11.1,flow,10,0,6,696.5,280.0,control,T9,Devin Vassell,ball+box
+b,672,11.2,fit,10,1,6,706.9,276.8,control,T9,Devin Vassell,ball+box
+b,678,11.3,flow,10,1,6,714.1,276.2,control,T9,Devin Vassell,ball+box
+b,684,11.4,fit,10,2,6,719.5,275.6,control,T9,Devin Vassell,ball+box
+b,690,11.5,flow,10,1,6,719.6,275.4,control,T9,Devin Vassell,ball+box
+b,696,11.6,fit,11,0,6,716.8,282.1,control,T9,Devin Vassell,ball+box
+b,702,11.7,flow,10,2,6,713.7,302.5,control,T9,Devin Vassell,ball+box
+b,708,11.8,flow,10,1,6,712.0,328.0,control,T9,Devin Vassell,same_owner_gap
+b,714,11.9,flow,9,0,6,724.6,307.3,control,T9,Devin Vassell,ball+box
+b,720,12.0,fit,8,0,5,737.3,285.5,control,T9,Devin Vassell,ball+box
+c,0,0.0,fit,10,0,9,237.8,317.5,unknown,,,unknown
+c,6,0.1,flow,10,0,9,231.8,303.0,control,T3,,ball+box
+c,12,0.2,fit,10,0,9,223.1,285.7,control,T3,,ball+box
+c,18,0.3,flow,10,1,9,217.6,272.3,control,T3,,ball+box
+c,24,0.4,fit,10,0,9,,,unknown,,,unknown
+c,30,0.5,flow,10,0,9,,,unknown,,,unknown
+c,36,0.6,fit,10,0,9,,,unknown,,,unknown
+c,42,0.7,flow,10,0,9,,,unknown,,,unknown
+c,48,0.8,fit,10,0,9,659.6,105.5,unknown,,,unknown
+c,54,0.9,flow,10,0,9,808.1,184.8,unknown,,,unknown
+c,60,1.0,fit,10,2,9,796.3,184.4,unknown,,,unknown
+c,66,1.1,flow,10,1,9,507.4,65.3,unknown,,,unknown
+c,72,1.2,fit,10,2,9,495.4,65.0,unknown,,,unknown
+c,78,1.3,flow,10,1,9,,,unknown,,,unknown
+c,84,1.4,fit,10,0,9,472.1,64.3,unknown,,,unknown
+c,90,1.5,flow,10,0,9,,,unknown,,,unknown
+c,96,1.6,fit,10,0,9,487.6,64.9,unknown,,,unknown
+c,102,1.7,flow,10,0,9,220.2,247.9,control,T3,,ball+box
+c,108,1.8,fit,10,0,9,226.5,251.2,control,T3,,ball+box
+c,114,1.9,flow,10,0,9,232.3,262.8,control,T3,,ball+box
+c,120,2.0,fit,10,0,9,228.9,270.0,control,T3,,ball+box
+c,126,2.1,flow,10,0,9,220.9,251.9,control,T3,,ball+box
+c,132,2.2,fit,10,1,9,213.6,242.2,unknown,,,unknown
+c,138,2.3,flow,10,1,9,,,unknown,,,static
+c,144,2.4,fit,10,1,9,,,unknown,,,static
+c,150,2.5,flow,10,0,9,,,unknown,,,static
+c,156,2.6,fit,10,0,9,176.0,273.7,unknown,,,unknown
+c,162,2.7,flow,10,0,9,,,unknown,,,static
+c,168,2.8,fit,10,0,9,,,unknown,,,static
+c,174,2.9,flow,10,1,9,,,unknown,,,static
+c,180,3.0,fit,10,0,9,140.0,248.2,unknown,,,unknown
+c,186,3.1,flow,10,0,9,,,unknown,,,static
+c,192,3.2,fit,10,0,9,,,unknown,,,static
+c,198,3.3,flow,10,1,9,183.5,266.1,unknown,,,contested
+c,204,3.4,fit,10,0,9,187.4,263.4,unknown,,,contested
+c,210,3.5,flow,9,0,8,,,unknown,,,static
+c,216,3.6,fit,9,1,8,,,unknown,,,static
+c,222,3.7,flow,9,2,8,,,unknown,,,static
+c,228,3.8,fit,9,2,8,,,unknown,,,static
+c,234,3.9,flow,9,2,8,,,unknown,,,static
+c,240,4.0,fit,9,0,8,,,unknown,,,static
+c,246,4.1,flow,9,0,8,290.2,244.3,control,T3,,ball+box
+c,252,4.2,fit,9,0,8,301.8,235.2,control,T3,,ball+box
+c,258,4.3,flow,9,0,8,324.5,232.5,control,T3,,ball+box
+c,264,4.4,fit,9,0,8,349.0,238.3,control,T3,,ball+box
+c,270,4.5,flow,9,0,8,366.3,273.6,control,T3,,same_owner_gap
+c,276,4.6,fit,9,0,8,369.5,253.1,control,T3,,ball+box
+c,282,4.7,flow,9,0,8,414.3,95.2,control,T3,,same_owner_gap
+c,288,4.8,fit,9,1,8,,,control,T3,,same_owner_gap
+c,294,4.9,flow,9,1,8,,,control,T3,,same_owner_gap
+c,300,5.0,fit,9,0,8,439.4,250.9,control,T3,,same_owner_gap
+c,306,5.1,flow,8,0,7,471.2,259.6,shot,,,shot_path
+c,312,5.2,fit,8,0,7,,,shot,,,shot_path
+c,318,5.3,flow,8,0,7,521.3,208.5,shot,,,shot_path
+c,324,5.4,fit,8,0,7,543.4,187.7,shot,,,shot_path
+c,330,5.5,flow,8,0,7,557.5,168.9,shot,,,shot_path
+c,336,5.6,fit,9,0,8,571.9,153.8,shot,,,shot_path
+c,342,5.7,flow,9,0,8,586.9,144.4,shot,,,shot_path
+c,348,5.8,fit,9,0,8,593.4,139.1,unknown,,,unknown
+c,354,5.9,flow,9,1,8,588.2,139.9,unknown,,,unknown
+c,360,6.0,fit,10,2,8,581.8,144.4,unknown,,,unknown
+c,366,6.1,flow,10,1,8,575.3,154.3,unknown,,,unknown
+c,372,6.2,fit,10,0,8,569.1,168.9,unknown,,,unknown
+c,378,6.3,flow,10,1,8,562.5,190.6,unknown,,,unknown
+c,384,6.4,fit,9,0,7,556.8,218.1,rebound_candidate,T4,Devin Vassell,ball+box
+c,390,6.5,flow,9,0,7,544.5,229.0,control,T4,Devin Vassell,ball+box
+c,396,6.6,fit,9,0,7,,,control,T4,Devin Vassell,same_owner_gap
+c,402,6.7,flow,8,0,6,512.8,286.6,control,T4,Devin Vassell,ball+box
+c,408,6.8,fit,8,0,6,493.7,290.2,control,T4,Devin Vassell,ball+box
+c,414,6.9,flow,8,0,6,475.0,298.7,control,T4,Devin Vassell,same_owner_gap
+c,420,7.0,fit,8,0,6,,,control,T4,Devin Vassell,same_owner_gap
+c,426,7.1,flow,8,0,6,465.7,341.6,control,T4,Devin Vassell,same_owner_gap
+c,432,7.2,fit,8,0,6,480.9,315.7,control,T4,Devin Vassell,ball+box
+c,438,7.3,flow,9,0,6,485.0,302.7,control,T4,Devin Vassell,ball+box
+c,444,7.4,fit,10,0,7,483.2,294.6,control,T4,Devin Vassell,ball+box
+c,450,7.5,flow,10,1,7,474.0,287.9,control,T4,Devin Vassell,ball+box
+c,456,7.6,fit,10,1,7,465.8,285.5,control,T9,Stephon Castle,ball+box
+c,462,7.7,flow,10,1,7,460.0,300.2,control,T9,Stephon Castle,ball+box
+c,468,7.8,fit,10,1,7,461.1,332.5,control,T9,Stephon Castle,same_owner_gap
+c,474,7.9,flow,10,0,7,478.7,325.7,control,T9,Stephon Castle,same_owner_gap
+c,480,8.0,fit,9,0,7,506.3,300.7,control,T9,Stephon Castle,ball+box
+c,486,8.1,flow,8,0,7,532.6,283.9,unknown,,,unknown
+c,492,8.2,fit,8,0,7,555.1,286.6,unknown,,,unknown
+c,498,8.3,flow,8,0,7,,,unknown,,,unknown
+d,0,0.0,flow,10,0,9,587.3,203.5,unknown,,,single
+d,6,0.1,flow,10,0,9,,,unknown,,,static
+d,12,0.2,flow,10,0,9,560.6,200.8,control,T10,Mikal Bridges,ball+box
+d,18,0.3,flow,10,0,9,549.7,202.2,control,T10,Mikal Bridges,ball+box
+d,24,0.4,flow,10,0,9,540.2,209.7,control,T10,Mikal Bridges,ball+box
+d,30,0.5,flow,10,0,9,529.1,231.8,control,T10,Mikal Bridges,ball+box
+d,36,0.6,fit,11,0,9,512.1,260.0,control,T10,Mikal Bridges,same_owner_gap
+d,42,0.7,flow,11,0,9,484.4,236.8,control,T10,Mikal Bridges,ball+box
+d,48,0.8,fit,10,0,9,456.8,218.9,control,T10,Mikal Bridges,ball+box
+d,54,0.9,flow,10,0,9,439.8,209.5,control,T10,Mikal Bridges,ball+box
+d,60,1.0,fit,10,0,9,430.0,204.4,control,T10,Mikal Bridges,ball+box
+d,66,1.1,flow,10,1,9,424.2,207.7,control,T10,Mikal Bridges,ball+box
+d,72,1.2,fit,9,1,8,424.3,223.6,control,T10,Mikal Bridges,ball+box
+d,78,1.3,flow,9,1,8,416.0,258.7,control,T10,Mikal Bridges,same_owner_gap
+d,84,1.4,fit,9,1,8,,,control,T10,Mikal Bridges,same_owner_gap
+d,90,1.5,flow,9,0,8,381.7,218.8,control,T10,Mikal Bridges,ball+box
+d,96,1.6,fit,9,0,8,374.3,211.9,control,T10,Mikal Bridges,ball+box
+d,102,1.7,flow,9,0,8,377.2,208.6,control,T10,Mikal Bridges,ball+box
+d,108,1.8,fit,9,1,8,,,control,T10,Mikal Bridges,same_owner_gap
+d,114,1.9,flow,9,1,8,387.7,234.2,control,T10,Mikal Bridges,ball+box
+d,120,2.0,flow,9,1,8,380.7,259.6,control,T10,Mikal Bridges,ball+box
+d,126,2.1,flow,9,1,8,372.5,241.5,control,T10,Mikal Bridges,ball+box
+d,132,2.2,fit,9,0,8,382.1,240.8,control,T10,Mikal Bridges,ball+box
+d,138,2.3,flow,10,0,9,396.0,250.7,control,T10,Mikal Bridges,ball+box
+d,144,2.4,fit,10,1,9,398.9,246.3,control,T10,Mikal Bridges,same_owner_gap
+d,150,2.5,flow,9,0,9,396.7,227.0,control,T10,Mikal Bridges,same_owner_gap
+d,156,2.6,fit,10,0,10,,,control,T10,Mikal Bridges,same_owner_gap
+d,162,2.7,flow,10,1,10,,,control,T10,Mikal Bridges,same_owner_gap
+d,168,2.8,flow,10,0,10,,,control,T10,Mikal Bridges,same_owner_gap
+d,174,2.9,flow,10,0,10,,,control,T10,Mikal Bridges,same_owner_gap
+d,180,3.0,flow,10,0,10,,,control,T10,Mikal Bridges,same_owner_gap
+d,186,3.1,flow,10,0,10,399.7,235.2,control,T10,Mikal Bridges,ball+box
+d,192,3.2,flow,10,1,10,,,control,T10,Mikal Bridges,same_owner_gap
+d,198,3.3,flow,10,1,10,367.7,224.9,control,T10,Mikal Bridges,ball+box
+d,204,3.4,fit,10,0,10,,,pass_candidate,,,unknown
+d,210,3.5,flow,10,1,10,,,pass_candidate,,,unknown
+d,216,3.6,fit,10,0,10,,,pass_candidate,,,unknown
+d,222,3.7,flow,10,0,10,,,pass_candidate,,,static
+d,228,3.8,fit,10,0,10,,,pass_candidate,,,static
+d,234,3.9,flow,10,0,10,325.5,159.7,pass_candidate,,,unknown
+d,240,4.0,fit,10,0,10,310.3,154.6,pass_candidate,,,unknown
+d,246,4.1,flow,10,0,10,293.8,153.8,pass_candidate,,,unknown
+d,252,4.2,flow,10,1,10,280.1,157.3,pass_candidate,,,unknown
+d,258,4.3,flow,10,0,10,259.3,167.1,pass_candidate,,,unknown
+d,264,4.4,flow,10,0,10,,,pass_candidate,,,unknown
+d,270,4.5,flow,10,0,10,251.4,185.8,control,T12,Karl-Anthony Towns,ball+box
+d,276,4.6,fit,10,0,10,260.0,195.0,control,T12,Karl-Anthony Towns,ball+box
+d,282,4.7,flow,10,0,10,,,control,T12,Karl-Anthony Towns,same_owner_gap
+d,288,4.8,flow,10,0,10,,,control,T12,Karl-Anthony Towns,same_owner_gap
+d,294,4.9,flow,10,0,10,294.5,247.7,control,T12,Karl-Anthony Towns,ball+box
+d,300,5.0,flow,10,0,10,304.3,248.1,control,T12,Karl-Anthony Towns,ball+box
+d,306,5.1,flow,10,0,10,318.5,227.0,control,T12,Karl-Anthony Towns,ball+box
+d,312,5.2,flow,10,0,10,310.1,205.8,control,T12,Karl-Anthony Towns,ball+box
+d,318,5.3,flow,10,0,10,307.8,194.3,control,T12,Karl-Anthony Towns,ball+box
+d,324,5.4,flow,10,0,10,314.8,172.8,shot,,,shot_path
+d,330,5.5,flow,10,0,10,342.1,142.1,shot,,,shot_path
+d,336,5.6,flow,10,0,10,371.9,113.7,shot,,,shot_path
+d,342,5.7,flow,10,0,10,402.7,90.8,shot,,,shot_path
+d,348,5.8,fit,10,0,10,432.9,71.7,shot,,,shot_path
+d,354,5.9,flow,10,0,10,460.7,57.6,shot,,,shot_path
+d,360,6.0,fit,10,0,10,485.4,51.6,shot,,,shot_path
+d,366,6.1,flow,10,0,10,510.6,48.1,shot,,,shot_path
+d,372,6.2,fit,10,0,10,535.5,47.3,shot,,,shot_path
+d,378,6.3,flow,10,0,10,563.7,53.2,shot,,,shot_path
+d,384,6.4,flow,10,0,10,592.2,63.6,shot,,,shot_path
+d,390,6.5,flow,10,0,10,619.5,78.0,shot,,,shot_path
+d,396,6.6,flow,10,0,10,649.9,99.0,shot,,,shot_path
+d,402,6.7,flow,10,0,10,680.1,122.9,shot,,,shot_path
+d,408,6.8,flow,10,0,10,,,shot,,,shot_path
+d,414,6.9,flow,10,0,10,695.3,148.6,shot,,,shot_path
+d,420,7.0,fit,10,0,10,688.5,153.5,unknown,,,unknown
+d,426,7.1,flow,10,0,10,680.6,161.6,unknown,,,unknown
+d,432,7.2,flow,10,0,10,674.0,175.3,unknown,,,unknown
+d,438,7.3,flow,11,0,10,665.5,194.0,control,T1,Evan Mobley,ball+box
+d,444,7.4,flow,11,1,10,666.4,206.7,control,T1,Evan Mobley,ball+box
+d,450,7.5,flow,11,0,9,673.8,217.5,control,T1,Evan Mobley,same_owner_gap
+d,456,7.6,flow,12,0,9,682.6,224.3,control,T1,Evan Mobley,ball+box
+d,462,7.7,flow,11,0,8,694.0,226.3,control,T1,Evan Mobley,ball+box
+d,468,7.8,flow,11,1,8,,,unknown,,,unknown
+d,474,7.9,flow,11,2,8,,,unknown,,,unknown
+d,480,8.0,flow,11,0,8,,,unknown,,,unknown
+d,486,8.1,flow,11,0,8,,,unknown,,,unknown
+d,492,8.2,fit,11,0,8,,,unknown,,,unknown
+d,498,8.3,flow,11,2,8,,,unknown,,,unknown
+d,504,8.4,flow,11,1,8,,,unknown,,,unknown
+d,510,8.5,flow,11,1,8,,,unknown,,,unknown
+d,516,8.6,flow,11,0,8,,,unknown,,,unknown
+d,522,8.7,flow,11,0,8,,,unknown,,,unknown
+d,528,8.8,flow,11,0,8,,,unknown,,,unknown
+d,534,8.9,flow,11,0,8,,,unknown,,,unknown
+d,540,9.0,flow,11,0,8,,,unknown,,,unknown
+e,0,0.0,flow,10,0,9,839.2,328.1,unknown,,,unknown
+e,6,0.1,flow,10,1,9,847.3,324.4,control,T5,Jalen Brunson,ball+box
+e,12,0.2,fit,10,0,9,858.3,308.9,control,T5,Jalen Brunson,ball+box
+e,18,0.3,flow,10,0,9,863.0,301.9,control,T5,Jalen Brunson,ball+box
+e,24,0.4,fit,10,0,9,866.3,298.4,control,T5,Jalen Brunson,ball+box
+e,30,0.5,flow,10,0,9,868.6,297.4,control,T5,Jalen Brunson,ball+box
+e,36,0.6,fit,11,0,9,871.4,301.5,control,T5,Jalen Brunson,ball+box
+e,42,0.7,flow,11,0,9,869.7,311.6,control,T5,Jalen Brunson,ball+box
+e,48,0.8,fit,11,0,9,857.8,323.4,control,T5,Jalen Brunson,ball+box
+e,54,0.9,flow,10,0,9,842.4,332.4,control,T5,Jalen Brunson,ball+box
+e,60,1.0,fit,10,0,9,859.0,329.0,control,T5,Jalen Brunson,ball+box
+e,66,1.1,flow,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,72,1.2,fit,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,78,1.3,flow,10,0,9,895.0,269.8,control,T5,Jalen Brunson,ball+box
+e,84,1.4,fit,10,0,9,893.1,262.3,control,T5,Jalen Brunson,ball+box
+e,90,1.5,flow,10,1,9,882.0,258.1,control,T5,Jalen Brunson,same_owner_gap
+e,96,1.6,fit,10,1,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,102,1.7,flow,10,2,9,818.0,256.8,control,T5,Jalen Brunson,same_owner_gap
+e,108,1.8,fit,10,1,9,798.6,272.5,control,T5,Jalen Brunson,ball+box
+e,114,1.9,flow,10,1,9,785.3,292.9,control,T5,Jalen Brunson,same_owner_gap
+e,120,2.0,fit,10,0,9,788.2,267.8,control,T5,Jalen Brunson,ball+box
+e,126,2.1,flow,10,0,9,785.9,251.4,control,T5,Jalen Brunson,ball+box
+e,132,2.2,fit,10,0,9,773.7,243.8,control,T5,Jalen Brunson,ball+box
+e,138,2.3,flow,10,0,9,759.8,243.0,control,T5,Jalen Brunson,ball+box
+e,144,2.4,fit,10,0,9,749.8,260.9,control,T5,Jalen Brunson,ball+box
+e,150,2.5,flow,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,156,2.6,fit,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,162,2.7,flow,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,168,2.8,fit,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,174,2.9,flow,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,180,3.0,fit,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,186,3.1,flow,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,192,3.2,fit,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,198,3.3,flow,10,0,9,,,control,T5,Jalen Brunson,same_owner_gap
+e,204,3.4,fit,10,0,9,713.7,200.7,control,T5,Jalen Brunson,ball+box
+e,210,3.5,flow,10,2,9,721.8,173.6,control,T5,Jalen Brunson,same_owner_gap
+e,216,3.6,fit,10,1,9,738.6,150.8,control,T5,Jalen Brunson,ball+box
+e,222,3.7,flow,10,1,9,748.8,130.9,control,T5,Jalen Brunson,ball+box
+e,228,3.8,fit,10,1,9,751.8,119.7,control,T5,Jalen Brunson,ball+box
+e,234,3.9,flow,10,1,9,758.7,112.3,control,T5,Jalen Brunson,ball+box
+e,240,4.0,fit,10,0,9,763.6,109.2,control,T5,Jalen Brunson,ball+box
+e,246,4.1,flow,10,0,9,769.7,112.2,pass_candidate,,,unknown
+e,252,4.2,fit,10,0,9,771.1,122.3,pass_candidate,,,unknown
+e,258,4.3,flow,10,0,9,773.1,135.9,pass_candidate,,,unknown
+e,264,4.4,fit,10,0,9,775.1,155.8,pass_candidate,,,unknown
+e,270,4.5,flow,10,0,9,777.3,180.4,pass_candidate,,,unknown
+e,276,4.6,fit,10,1,9,779.6,211.0,control,T4,Karl-Anthony Towns,ball+box
+e,282,4.7,flow,10,0,9,778.1,241.8,control,T4,Karl-Anthony Towns,ball+box
+e,288,4.8,fit,10,0,9,770.7,262.0,control,T4,Karl-Anthony Towns,ball+box
+e,294,4.9,flow,10,0,9,763.3,281.6,control,T4,Karl-Anthony Towns,ball+box
+e,300,5.0,fit,10,0,9,752.4,289.0,control,T4,Karl-Anthony Towns,ball+box
+e,306,5.1,flow,10,0,9,738.8,272.0,control,T4,Karl-Anthony Towns,same_owner_gap
+e,312,5.2,fit,10,0,9,751.7,243.6,control,T4,Karl-Anthony Towns,same_owner_gap
+e,318,5.3,flow,10,0,9,767.6,228.4,control,T4,Karl-Anthony Towns,ball+box
+e,324,5.4,fit,10,0,9,775.7,224.3,control,T4,Karl-Anthony Towns,ball+box
+e,330,5.5,flow,10,0,9,778.6,231.8,control,T4,Karl-Anthony Towns,ball+box
+e,336,5.6,fit,10,0,9,780.6,253.7,control,T4,Karl-Anthony Towns,ball+box
+e,342,5.7,flow,10,0,9,778.4,263.1,control,T4,Karl-Anthony Towns,ball+box
+e,348,5.8,fit,10,0,9,778.1,261.2,control,T4,Karl-Anthony Towns,ball+box
+e,354,5.9,flow,10,0,9,769.6,259.1,control,T4,Karl-Anthony Towns,ball+box
+e,360,6.0,fit,10,0,9,756.5,267.2,control,T4,Karl-Anthony Towns,ball+box
+e,366,6.1,flow,10,0,9,,,control,T4,Karl-Anthony Towns,same_owner_gap
+e,372,6.2,fit,10,0,9,,,control,T4,Karl-Anthony Towns,same_owner_gap
+e,378,6.3,flow,10,0,9,746.6,278.2,control,T4,Karl-Anthony Towns,ball+box
+e,384,6.4,fit,10,0,9,745.3,259.1,control,T4,Karl-Anthony Towns,ball+box
+e,390,6.5,flow,10,1,9,743.5,247.8,control,T4,Karl-Anthony Towns,same_owner_gap
+e,396,6.6,fit,10,0,9,736.1,242.5,control,T4,Karl-Anthony Towns,ball+box
+e,402,6.7,flow,10,0,9,721.4,243.3,control,T4,Karl-Anthony Towns,ball+box
+e,408,6.8,fit,10,0,9,,,control,T4,Karl-Anthony Towns,same_owner_gap
+e,414,6.9,flow,10,0,9,720.3,273.2,control,T4,Karl-Anthony Towns,ball+box
+e,420,7.0,fit,10,0,9,713.8,305.6,control,T4,Karl-Anthony Towns,ball+box
+e,426,7.1,flow,10,0,9,721.0,286.8,control,T4,Karl-Anthony Towns,ball+box
+e,432,7.2,fit,10,0,9,729.1,271.3,control,T4,Karl-Anthony Towns,ball+box
+e,438,7.3,flow,10,0,9,734.6,256.8,control,T4,Karl-Anthony Towns,ball+box
+e,444,7.4,fit,10,0,9,727.6,241.6,control,T4,Karl-Anthony Towns,ball+box
+e,450,7.5,flow,10,0,9,712.0,234.8,control,T4,Karl-Anthony Towns,ball+box
+e,456,7.6,fit,10,0,9,680.9,241.5,pass_candidate,,,contested
+e,462,7.7,flow,10,0,9,646.2,257.3,pass_candidate,,,contested
+e,468,7.8,fit,10,0,9,610.8,279.4,pass_candidate,,,unknown
+e,474,7.9,flow,10,0,9,575.1,307.2,pass_candidate,,,unknown
+e,480,8.0,fit,10,0,9,,,pass_candidate,,,unknown
+e,486,8.1,flow,10,0,9,,,pass_candidate,,,unknown
+e,492,8.2,fit,10,0,9,,,pass_candidate,,,unknown
+e,498,8.3,flow,10,0,9,518.2,364.5,control,T3,Josh Hart,ball+box
+e,504,8.4,fit,10,0,9,507.6,369.4,control,T3,Josh Hart,ball+box
+e,510,8.5,flow,10,0,9,498.6,361.4,control,T3,Josh Hart,ball+box
+e,516,8.6,fit,10,0,9,491.5,333.6,control,T3,Josh Hart,ball+box
+e,522,8.7,flow,10,0,9,498.6,304.5,control,T3,Josh Hart,ball+box
+e,528,8.8,fit,10,0,9,508.5,286.9,control,T3,Josh Hart,ball+box
+e,534,8.9,flow,10,0,9,513.4,274.5,shot,,,shot_path
+e,540,9.0,fit,10,0,9,510.9,256.3,shot,,,shot_path
+e,546,9.1,flow,10,0,9,493.7,213.6,shot,,,shot_path
+e,552,9.2,fit,10,0,9,473.1,168.7,shot,,,shot_path
+e,558,9.3,flow,10,0,9,453.0,135.0,shot,,,shot_path
+e,564,9.4,fit,10,0,9,435.2,105.1,shot,,,shot_path
+e,570,9.5,flow,10,0,9,416.8,82.6,shot,,,shot_path
+e,576,9.6,fit,10,0,9,400.7,67.7,shot,,,shot_path
+e,582,9.7,flow,10,0,9,384.3,59.1,shot,,,shot_path
+e,588,9.8,fit,10,0,9,368.1,56.5,shot,,,shot_path
+e,594,9.9,flow,11,0,9,354.0,59.2,shot,,,shot_path
+e,600,10.0,fit,11,0,9,338.7,67.8,shot,,,shot_path
+e,606,10.1,flow,11,0,9,325.6,81.2,shot,,,shot_path
+e,612,10.2,fit,11,1,9,313.0,100.4,shot,,,shot_path
+e,618,10.3,flow,11,0,9,300.5,117.7,shot,,,shot_path
+e,624,10.4,fit,11,0,9,293.3,131.3,unknown,,,unknown
+e,630,10.5,flow,11,1,9,299.5,148.5,unknown,,,unknown
+e,636,10.6,fit,11,0,9,304.6,167.1,unknown,,,unknown
+e,642,10.7,flow,11,1,9,309.5,191.2,unknown,,,unknown
+e,648,10.8,fit,11,0,9,,,unknown,,,unknown
+e,654,10.9,flow,10,1,8,,,unknown,,,unknown
+e,660,11.0,fit,10,1,8,,,unknown,,,unknown
+e,666,11.1,flow,9,1,7,,,unknown,,,unknown
+e,672,11.2,fit,10,0,7,,,unknown,,,unknown
+e,678,11.3,flow,9,1,7,,,unknown,,,unknown
+e,684,11.4,fit,9,0,7,,,unknown,,,unknown
+e,690,11.5,flow,9,1,7,,,unknown,,,unknown
+e,696,11.6,fit,9,0,7,,,unknown,,,unknown
+e,702,11.7,flow,9,1,7,,,unknown,,,unknown
+e,708,11.8,fit,9,1,7,,,unknown,,,unknown
+e,714,11.9,flow,9,0,7,,,unknown,,,unknown
