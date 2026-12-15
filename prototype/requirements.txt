@@ -1,0 +1,8 @@
+numpy==2.5.5
+scipy==1.17.0
+opencv-python-headless==5.1.0.95
+Pillow==13.0.0
+onnxruntime==1.32.0
+sherpa-onnx==2.0.4
+sherpa-onnx-core==2.0.4
+llama-cpp-python==0.3.38

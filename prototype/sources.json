@@ -1,0 +1,37 @@
+{
+  "a": {
+    "roster": "20260418_ATLNYK.txt",
+    "book": "https://statsdmz.nba.com/pdfs/20260418/20260418_ATLNYK_book.pdf",
+    "video": "https://huggingface.co/datasets/koppolusameer/knicks_2026_nbafinals_shots/resolve/main/videos/0042500121_17.mp4",
+    "source_sha": "7cd08789ae4d26eae3b421dcc47a4dff22ad18940ced166afbc41f91cb91e824",
+    "pred_sha": "a8efb8f513cbc0e1cd99f1e7c879f5452ab48c23dd3a99f3e8135b912ce489f7"
+  },
+  "b": {
+    "roster": "20260603_NYKSAS.txt",
+    "book": "https://statsdmz.nba.com/pdfs/20260603/20260603_NYKSAS_book.pdf",
+    "video": "https://huggingface.co/datasets/koppolusameer/knicks_2026_nbafinals_shots/resolve/main/videos/0042500401_20.mp4",
+    "source_sha": "a055cd12b2e77d075ec2a75ba87a44dea0f474ab71d2a82127026ddc325ad9fa",
+    "pred_sha": "8c3c22256510f1ee5afdbcee0413e12ed2a9f6d88e4b639e4644147514b3aa8f"
+  },
+  "c": {
+    "roster": "20260605_NYKSAS.txt",
+    "book": "https://statsdmz.nba.com/pdfs/20260605/20260605_NYKSAS_book.pdf",
+    "video": "https://huggingface.co/datasets/koppolusameer/knicks_2026_nbafinals_shots/resolve/main/videos/0042500402_41.mp4",
+    "source_sha": "eac1cb0f3d2860091f713f7262e6c7a3687fe751805c0291f10649b6ff443760",
+    "pred_sha": "eb3a88e61671b5b24cc30d1dc09eea0f755a430b91e9b3c1b8e985eca34a75c8"
+  },
+  "d": {
+    "roster": "20260523_NYKCLE.txt",
+    "book": "https://statsdmz.nba.com/pdfs/20260523/20260523_NYKCLE_book.pdf",
+    "video": "https://huggingface.co/datasets/koppolusameer/knicks_2026_nbafinals_shots/resolve/main/videos/0042500303_9.mp4",
+    "source_sha": "e129d191093a8bc159e94b386d99806b4f5cb15d1ea06e8f98ad52219b280c9a",
+    "pred_sha": "5bfd5c2f402dcf9cee3cd11e486ad7ae92c7d45a607fe60ac437b1c9f7692524"
+  },
+  "e": {
+    "roster": "20260608_SASNYK.txt",
+    "book": "https://statsdmz.nba.com/pdfs/20260608/20260608_SASNYK_book.pdf",
+    "video": "https://huggingface.co/datasets/koppolusameer/knicks_2026_nbafinals_shots/resolve/main/videos/0042500403_24.mp4",
+    "source_sha": "127941e205c6c7d72aeda65f1bfd66790e2c89080f8bbcfb293df8c2b8aa423a",
+    "pred_sha": "feb22f45949a196943719bbbd95a296cba1a5ea7f4a81f142831d99302ef37cf"
+  }
+}

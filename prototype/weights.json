@@ -1,0 +1,22 @@
+{
+  "m.onnx": {
+    "url": "https://huggingface.co/ortizeg/basketball-yolox-m-800/resolve/main/yolox_m_basketball_800.onnx",
+    "sha": "60e72a5920308c55ccbf6413a598bc45225ca162674b30f74dd7eb5d311331e2"
+  },
+  "weights.onnx": {
+    "url": "https://huggingface.co/MTerryJack/Element-PitchCalib-Basketball-Court/resolve/main/weights.onnx",
+    "sha": "9c00051bd207f5b76c6e492f3672be8dd7cce5a217ab271e971378fca057d26d"
+  },
+  "rec.onnx": {
+    "url": "rapidocr_onnxruntime==1.4.4/models/ch_PP-OCRv4_rec_infer.onnx",
+    "sha": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b"
+  },
+  "reid.onnx": {
+    "url": "https://huggingface.co/anriha/osnet_x0_25_msmt17/resolve/main/osnet_x0_25_msmt17.onnx",
+    "sha": "e78604f4ccda49b8f41cd0f8f7303800ce75d2361895ebb0729513c1bf53d277"
+  },
+  "qwen.gguf": {
+    "url": "https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "sha": "3605803b982cb64aead44f6c1b2ae36e3acdb41d8e46c8a94c6533bc4c67e597"
+  }
+}
